@@ -1,0 +1,7 @@
+ACME Corp Salary and Payroll Policy
+
+Pay Date: Salaries are credited on the last working day of every month.
+Payslips: Payslips are available on the finance portal on the 1st of the following month.
+Bonus: Annual performance bonus is paid in April, ranging from 5 to 15 percent of annual salary.
+Tax: Income tax is deducted at source (TDS). Employees must submit investment proofs by January 31.
+Salary Queries: Contact the payroll team at payroll@acme.example for any salary related questions.

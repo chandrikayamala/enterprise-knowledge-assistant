@@ -1,0 +1,16 @@
+# chromadb
+# sentence-transformers
+# pypdf
+# google-genai
+# python-dotenv
+# streamlit
+# chromadb
+# pypdf
+# google-genai
+# python-dotenv
+# streamlit
+chromadb
+pypdf
+google-genai
+python-dotenv
+streamlit

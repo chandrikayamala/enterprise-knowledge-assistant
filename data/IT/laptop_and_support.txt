@@ -1,0 +1,7 @@
+ACME Corp IT Support and Laptop Policy
+
+Helpdesk: Raise tickets at the IT helpdesk portal or email helpdesk@acme.example. Support hours are 9 AM to 7 PM, Monday to Friday.
+Response Time: Critical issues are answered within 1 hour. Normal issues within 1 working day.
+Laptop Refresh: Laptops are replaced every 3 years.
+Software Installation: Only software approved by IT may be installed. Submit a software request ticket for new tools.
+VPN: Remote employees must use the company VPN when accessing internal systems.

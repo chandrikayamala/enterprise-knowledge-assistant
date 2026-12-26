@@ -1,0 +1,67 @@
+ACME Corp Leave Policy
+
+Annual Leave: Every full-time employee gets 24 days of paid annual leave per calendar year.
+Sick Leave: Employees get 12 days of paid sick leave per year. A medical certificate is required for sick leave longer than 3 consecutive days.
+Casual Leave: Employees get 6 days of casual leave per year, which cannot be carried forward.
+Maternity Leave: Female employees are entitled to 26 weeks of paid maternity leave.
+Paternity Leave: Male employees are entitled to 2 weeks of paid paternity leave.
+Carry Forward: A maximum of 10 days of annual leave can be carried forward to the next year.
+Leave Application: Leave must be applied through the HR portal at least 3 working days in advance, except in emergencies.
+
+I am building an Enterprise Knowledge Management System using Python, Streamlit, ChromaDB, and Gemini AI.
+
+I need you to create 3 separate, professional-looking PDF documents for testing my RAG application.
+
+Create the following documents:
+
+**1. HR Policy Document**
+Filename: `hr_policy.pdf`
+
+Include:
+- Employee leave policy
+- Annual leave: 18 days
+- Casual leave: 12 days
+- Sick leave: 10 days
+- Working hours: 9 AM to 6 PM
+- Employee attendance rules
+- Holiday policy
+- Employee benefits
+- Leave application procedure
+
+**2. Finance Policy Document**
+Filename: `finance_policy.pdf`
+
+Include:
+- Salary processing: Last working day of every month
+- Employee reimbursement policy
+- Travel expense rules
+- Expense claim submission procedure
+- Payment approval process
+- Financial reporting guidelines
+
+**3. IT Security Policy Document**
+Filename: `it_policy.pdf`
+
+Include:
+- Password policy: Change passwords every 90 days
+- Company laptop usage rules
+- Antivirus requirements
+- Internet usage policy
+- Data security guidelines
+- Software installation permissions
+- Employee account access management
+
+Requirements:
+1. Create three separate PDF files, not one combined PDF.
+2. Use simple, clear English.
+3. Include headings, subheadings, bullet points, and tables wherever appropriate.
+4. Give each document at least 2–3 pages of meaningful content.
+5. Use fictional company information.
+6. Make the documents realistic and suitable for an enterprise environment.
+7. Avoid contradictory information.
+8. Include specific facts, numbers, dates, and procedures so that a RAG application can retrieve accurate answers.
+9. Do not use placeholder text.
+
+These documents are for educational and software testing purposes only.
+
+Provide all three PDFs separately.

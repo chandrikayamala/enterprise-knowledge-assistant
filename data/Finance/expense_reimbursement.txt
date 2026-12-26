@@ -1,0 +1,8 @@
+ACME Corp Expense Reimbursement Policy
+
+Submission Deadline: Expense claims must be submitted within 30 days of the expense date.
+Required Documents: Original bills or receipts must be attached to every claim.
+Travel: Domestic flights must be economy class. Hotel stay is reimbursed up to 5000 rupees per night.
+Meals: Daily meal allowance during business travel is 1000 rupees.
+Approval: Claims above 10000 rupees need approval from the Finance Head.
+Payment: Approved claims are paid within 10 working days.
