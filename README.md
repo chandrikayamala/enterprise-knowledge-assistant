@@ -45,3 +45,6 @@ GEMINI_API_KEY=your_api_key
 Run the application:
 
 streamlit run app.py
+## 🚀 Live Demo
+
+[Click here to use the application](https://enterprise-knowledge-assistant-gcsrzbnu4yfeczq4qenbxa.streamlit.app/)
